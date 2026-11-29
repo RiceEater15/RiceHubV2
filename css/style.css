@@ -603,6 +603,22 @@ main:not(.page) {
   padding: 0;
 }
 
+/* Back link on sub-pages */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color var(--fast) var(--ease);
+}
+
+.back-link i { font-size: 0.75rem; transition: transform var(--fast) var(--ease); }
+.back-link:hover { color: var(--text); }
+.back-link:hover i { transform: translateX(-2px); }
+
 /* ---------- Footer ---------- */
 
 .site-footer { border-top: 1px solid var(--border); }
