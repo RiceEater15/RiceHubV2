@@ -29,6 +29,30 @@ if (toggle && menu) {
   });
 }
 
+// Copy-to-clipboard buttons: <button data-copy="text">
+document.querySelectorAll('[data-copy]').forEach((btn) => {
+  const icon = btn.querySelector('i');
+  const label = btn.getAttribute('aria-label');
+
+  btn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(btn.dataset.copy);
+    } catch {
+      return;
+    }
+    btn.classList.add('is-copied');
+    btn.setAttribute('aria-label', 'Copied');
+    if (icon) icon.className = 'fa-solid fa-check';
+
+    clearTimeout(btn._copyTimer);
+    btn._copyTimer = setTimeout(() => {
+      btn.classList.remove('is-copied');
+      if (label) btn.setAttribute('aria-label', label);
+      if (icon) icon.className = 'fa-regular fa-copy';
+    }, 1500);
+  });
+});
+
 // Highlight the current page, so the header can be identical on every page
 const current = location.pathname.split('/').pop() || 'index.html';
 document.querySelectorAll('.nav-link').forEach((link) => {

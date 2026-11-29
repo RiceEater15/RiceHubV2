@@ -1,63 +1,134 @@
-// RiceHub V2 — shared nav script (load on every page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RiceHub V2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
 
-// Mobile menu toggle
-const toggle = document.querySelector('.nav-toggle');
-const menu = document.querySelector('.nav-menu');
+  <!-- ===== Header (copy this block to every page) ===== -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="brand">
+        <img src="Other/Logo.jpeg" alt="" class="brand-logo">
+        <span class="brand-name">RiceHub<span class="brand-tag">V2</span></span>
+      </a>
 
-function setMenu(open) {
-  toggle.setAttribute('aria-expanded', String(open));
-  menu.classList.toggle('is-open', open);
-}
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+      </button>
 
-if (toggle && menu) {
-  toggle.addEventListener('click', () => {
-    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
-  });
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i>Home</a></li>
+          <li><a class="nav-link" href="certificates.html"><i class="fa-solid fa-certificate"></i>Certificates</a></li>
+          <li><a class="nav-link" href="downloads.html"><i class="fa-solid fa-bolt"></i>Instant Downloads</a></li>
+          <li><a class="nav-link" href="repo.html"><i class="fa-solid fa-box-archive"></i>IPA Library</a></li>
+          <li><a class="nav-link" href="scripts.html"><i class="fa-solid fa-code"></i>Scripts</a></li>
+          <li><a class="nav-link" href="RiceSigner.html"><i class="fa-solid fa-pen-nib"></i>RiceSigner</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <!-- ===== End header ===== -->
 
-  // Close after picking a link or pressing Escape
-  menu.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => setMenu(false));
-  });
+  <main class="page">
+    <section class="hero reveal" style="--i:0">
+      <p class="eyebrow">// sideloading hub</p>
+      <h1>Welcome to RiceHub V2</h1>
+      <p class="lead">
+        A full remake of RiceHub built for a cleaner experience. Certificates, IPAs, DNS,
+        ESign, KSign, executor downloads and more, all in one place.
+      </p>
+      <div class="actions">
+        <a href="https://discord.gg/7MAtCatQSs" class="btn btn-primary" target="_blank" rel="noopener">
+          <i class="fa-brands fa-discord"></i>Join the Discord
+        </a>
+        <a href="https://ricemovies.vercel.app/Other/ricemovies.mobileconfig" class="btn btn-ghost" target="_blank" rel="noopener">
+          <i class="fa-solid fa-film"></i>Get RiceMovies
+        </a>
+      </div>
+    </section>
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') setMenu(false);
-  });
+    <p class="section-label reveal" style="--i:1">Explore</p>
+    <section class="tiles reveal" style="--i:2">
+      <a class="tile" href="certificates.html">
+        <i class="fa-solid fa-certificate"></i>
+        <span class="tile-title">Certificates</span>
+        <span class="tile-desc">Signing certs for sideloading</span>
+      </a>
+      <a class="tile" href="downloads.html">
+        <i class="fa-solid fa-bolt"></i>
+        <span class="tile-title">Instant Downloads</span>
+        <span class="tile-desc">Direct downloads, no detours</span>
+      </a>
+      <a class="tile" href="repo.html">
+        <i class="fa-solid fa-box-archive"></i>
+        <span class="tile-title">IPA Library</span>
+        <span class="tile-desc">Browse and grab IPAs</span>
+      </a>
+      <a class="tile" href="scripts.html">
+        <i class="fa-solid fa-code"></i>
+        <span class="tile-title">Scripts</span>
+        <span class="tile-desc">The scripts collection</span>
+      </a>
+      <a class="tile" href="RiceSigner.html">
+        <i class="fa-solid fa-pen-nib"></i>
+        <span class="tile-title">RiceSigner</span>
+        <span class="tile-desc">Sign your apps</span>
+      </a>
+    </section>
 
-  // Reset when resizing up to desktop
-  window.matchMedia('(min-width: 900px)').addEventListener('change', (e) => {
-    if (e.matches) setMenu(false);
-  });
-}
+    <section class="card reveal" style="--i:3">
+      <div class="card-head">
+        <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div>
+          <h2>DNS</h2>
+          <p class="card-sub">Install a DNS profile to help prevent blacklists and revokes.</p>
+        </div>
+      </div>
+      <div class="link-list">
+        <a class="link-row" href="https://skibiditech.co/skibidi.mobileconfig" target="_blank" rel="noopener">
+          <span class="link-row-main">Skibidi Tech DNS <span class="tag">Recommended</span></span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+        <a class="link-row" href="https://github.com/dns-khoindvn/oci-auto-vm/releases/download/DNS/khoindvn.mobileconfig" target="_blank" rel="noopener">
+          <span class="link-row-main">Khoindvn DNS</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+      <p class="note">More DNS options coming soon.</p>
+    </section>
 
-// Copy-to-clipboard buttons: <button data-copy="text">
-document.querySelectorAll('[data-copy]').forEach((btn) => {
-  const icon = btn.querySelector('i');
-  const label = btn.getAttribute('aria-label');
+    <section class="card profile reveal" style="--i:4">
+      <img src="https://ricebiodev.vercel.app/Other/profile.jpeg" alt="VietRiceLord" class="avatar">
+      <div>
+        <h2>VietRiceLord</h2>
+        <p class="profile-role">Founder · RiceHub V1 / V2 · RiceMovies</p>
+        <p class="profile-body">
+          Hey! I'm VietRiceLord, the owner and founder of RiceHub V1, RiceHub V2 and RiceMovies.
+          I'm here to help people sideload and more. Love you guys!
+        </p>
+      </div>
+    </section>
+  </main>
 
-  btn.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(btn.dataset.copy);
-    } catch {
-      return;
-    }
-    btn.classList.add('is-copied');
-    btn.setAttribute('aria-label', 'Copied');
-    if (icon) icon.className = 'fa-solid fa-check';
+  <!-- ===== Footer (copy this block to every page) ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 RiceHub. All rights reserved.</p>
+      <span class="mono">RHV2</span>
+    </div>
+  </footer>
 
-    clearTimeout(btn._copyTimer);
-    btn._copyTimer = setTimeout(() => {
-      btn.classList.remove('is-copied');
-      if (label) btn.setAttribute('aria-label', label);
-      if (icon) icon.className = 'fa-regular fa-copy';
-    }, 1500);
-  });
-});
-
-// Highlight the current page, so the header can be identical on every page
-const current = location.pathname.split('/').pop() || 'index.html';
-document.querySelectorAll('.nav-link').forEach((link) => {
-  if (link.getAttribute('href').toLowerCase() === current.toLowerCase()) {
-    link.classList.add('is-active');
-    link.setAttribute('aria-current', 'page');
-  }
-});
+  <script src="js/index.js"></script>
+</body>
+</html>
