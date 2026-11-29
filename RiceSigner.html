@@ -1,87 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RiceSigner</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        html, body {
-            height: 100%;
-            margin: 0;
-            overflow: hidden;
-        }
-        body {
-            display: flex;
-            flex-direction: column;
-        }
-        header {
-            flex-shrink: 0;
-        }
-        main.signer-main {
-            flex: 1;
-            padding: 0;
-            display: block;
-            min-height: 0;
-        }
-        .signer-frame {
-            width: 100%;
-            height: 100%;
-            border: none;
-            display: block;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RiceSigner · RiceHub V2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-<header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <img src="Other/Logo.jpeg" class="desktop-logo" alt="RiceHub Logo">
-        <img src="Other/Logo.jpeg" class="mobile-logo" alt="RiceHub Logo">
-        <span class="nav-title">
-            <span class="title-short">RHV2</span>
-            <span class="title-full">RiceSigner</span>
-        </span>
-        <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <div class="navbar-links">
-            <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html"><i class="fas fa-home"></i> Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="certificates.html"><i class="fas fa-certificate"></i> Certificates</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="downloads.html"><i class="fas fa-archive"></i> Instant Downloads</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="repo.html"><i class="fas fa-archive"></i> IPA Library</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="scripts.html"><i class="fas fa-archive"></i> Scripts</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link active" href="RiceSigner.html"><i class="fas fa-pen-nib"></i>RiceSigner</a>
-                </li>
-            </ul>
-        </div>
+<body class="signer-page">
+  <div class="stars" aria-hidden="true"></div>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="brand">
+        <img src="Other/Logo.jpeg" alt="" class="brand-logo">
+        <span class="brand-name">RiceHub<span class="brand-tag">V2</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i>Home</a></li>
+          <li><a class="nav-link" href="certificates.html"><i class="fa-solid fa-certificate"></i>Certificates</a></li>
+          <li><a class="nav-link" href="downloads.html"><i class="fa-solid fa-bolt"></i>Instant Downloads</a></li>
+          <li><a class="nav-link" href="repo.html"><i class="fa-solid fa-box-archive"></i>IPA Library</a></li>
+          <li><a class="nav-link" href="scripts.html"><i class="fa-solid fa-code"></i>Scripts</a></li>
+          <li><a class="nav-link" href="RiceSigner.html"><i class="fa-solid fa-pen-nib"></i>RiceSigner</a></li>
+        </ul>
+      </div>
     </nav>
-</header>
-<main class="signer-main">
-    <iframe
-        class="signer-frame"
-        src="https://rice-signer.onrender.com"
-        title="IPA Signer"
-    ></iframe>
-</main>
-<footer class="footer" style="display:none;">
-    <p>&copy; 2025 RiceHub. All rights reserved.</p>
-</footer>
-<script src="js/index.js"></script>
+  </header>
+  <!-- ===== End header ===== -->
+
+  <main class="signer-main">
+    <iframe class="signer-frame" src="https://rice-signer.onrender.com" title="RiceSigner: IPA signer"></iframe>
+  </main>
+
+  <script src="js/index.js"></script>
 </body>
 </html>
