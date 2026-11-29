@@ -603,6 +603,131 @@ main:not(.page) {
   padding: 0;
 }
 
+/* ---------- App / script cards (built by the list scripts) ---------- */
+
+.list-status {
+  margin: 4px 0 -8px;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--faint);
+}
+
+.list-status:empty { display: none; }
+
+.page #app-list {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.app-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color var(--fast) var(--ease), background-color var(--fast) var(--ease);
+}
+
+.app-card:hover { border-color: var(--border-hover); }
+
+.app-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.app-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.app-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.app-icon img.is-broken { visibility: hidden; }
+
+.app-main { min-width: 0; flex: 1; }
+
+.app-name {
+  font-size: 0.98rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--faint);
+}
+
+.app-version {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  border-radius: 4px;
+}
+
+.app-bundle {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: -4px;
+}
+
+.app-card .btn { margin-top: auto; }
+
+.btn-sm { height: 36px; padding: 0 14px; font-size: 0.85rem; }
+
+.copy-script.is-copied {
+  border-color: rgba(124, 58, 237, 0.55);
+  color: var(--accent-text);
+}
+
+.empty {
+  grid-column: 1 / -1;
+  padding: 40px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+#app-list .spinner { grid-column: 1 / -1; }
+
+/* Stagger cards in on first load only (not while typing in search) */
+#app-list.is-entering .app-card {
+  animation: rise 0.45s var(--ease) both;
+}
+#app-list.is-entering .app-card:nth-child(2) { animation-delay: 40ms; }
+#app-list.is-entering .app-card:nth-child(3) { animation-delay: 80ms; }
+#app-list.is-entering .app-card:nth-child(4) { animation-delay: 120ms; }
+#app-list.is-entering .app-card:nth-child(5) { animation-delay: 160ms; }
+#app-list.is-entering .app-card:nth-child(n+6) { animation-delay: 200ms; }
+
 /* Back link on sub-pages */
 .back-link {
   display: inline-flex;
