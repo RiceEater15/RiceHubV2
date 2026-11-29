@@ -491,6 +491,118 @@ main:not(.page) {
 
 .profile-body { color: var(--muted); font-size: 0.92rem; }
 
+/* ---------- Certificates ---------- */
+
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color var(--fast) var(--ease);
+}
+
+.cert:hover { border-color: var(--border-hover); }
+
+.cert-info { min-width: 0; }
+.cert h2 { font-size: 1rem; }
+
+.cert-org {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cert-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.pass {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 12px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: border-color var(--fast) var(--ease);
+}
+
+.pass code { font-family: inherit; }
+.pass:hover { border-color: var(--border-hover); }
+.pass-label { color: var(--faint); }
+
+.pass i {
+  width: 12px;
+  color: var(--faint);
+  font-size: 0.8rem;
+  transition: color var(--fast) var(--ease);
+}
+
+.pass.is-copied { border-color: rgba(124, 58, 237, 0.55); }
+.pass.is-copied i { color: var(--accent-text); }
+
+@media (max-width: 560px) {
+  .cert { flex-direction: column; align-items: stretch; }
+  .cert-org { white-space: normal; }
+  .pass, .cert-actions .btn { flex: 1; justify-content: center; }
+}
+
+/* ---------- Wide pages + search (IPA Library) ---------- */
+
+.page-wide { max-width: var(--wide); }
+.page-wide .hero { max-width: var(--max); }
+
+.search {
+  position: relative;
+  width: 100%;
+  max-width: var(--max);
+}
+
+.search i {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--faint);
+  font-size: 0.85rem;
+  pointer-events: none;
+  transition: color var(--fast) var(--ease);
+}
+
+.search #search-input {
+  max-width: none;
+  margin-bottom: 0;
+  padding-left: 40px;
+}
+
+.search:focus-within i { color: var(--accent-text); }
+
+.page #app-list {
+  max-width: none;
+  padding: 0;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer { border-top: 1px solid var(--border); }
