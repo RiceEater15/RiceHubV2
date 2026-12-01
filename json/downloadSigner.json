@@ -1,121 +1,135 @@
 [
   {
+    "name": "Ksign HSBC Bank",
+    "bundle_id": "app.ksign.com",
+    "version": "1.0",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
+    "download": "itms-services://?action=download-manifest&url=https://ricehubv2.netlify.app/OtherPlist/HSBCKsign.plist"
+  },
+  {
+    "name": "Ksign VINWASH Bank",
+    "bundle_id": "app.ksign.com",
+    "version": "1.0",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
+    "download": "itms-services://?action=download-manifest&url=https://ricehubv2.netlify.app/OtherPlist/vwash.plist"
+  },
+  {
     "name": "Ksign Ecolab",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/nnoefppgekbp.plist"
   },
   {
     "name": "Ksign Chengdu Railway",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/eamhadkndigc.plist"
   },
   {
     "name": "Ksign Viet Nam Rubber",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/idjbbheelkpp.plist"
   },
   {
     "name": "Ksign Viet Nam Rubber V1",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/gachcmkbfgpi.plist"
   },
   {
     "name": "Ksign Viet Nam Rubber V2",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/kjbmlohbihbi.plist"
   },
   {
     "name": "Ksign RAKUTEN",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/dphpgblmlojd.plist"
   },
   {
     "name": "Ksign Vietnam Electricity",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/geadoiiloimh.plist"
   },
   {
     "name": "Ksign Beihang University",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/gdkhlfchmfof.plist"
   },
   {
     "name": "Ksign VINWASH",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/gmkhipcnkilk.plist"
   },
   {
     "name": "Ksign HSBC Bank V1",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/pbemcddlcpho.plist"
   },
   {
     "name": "Ksign Jiangsu Simcere",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/mlieeiadepah.plist"
   },
   {
     "name": "Ksign Jiangsu Simcere V1",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/lodjpjcljdpi.plist"
   },
   {
     "name": "Ksign Moving Increasingly",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/imppbfhicihh.plist"
   },
   {
     "name": "Ksign Moving Increasingly V1",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/cmedecbjfimo.plist"
   },
   {
     "name": "Ksign China Telecom",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/phcfgoaomgja.plist"
   },
   {
     "name": "Ksign China Telecom V1",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/aomjaecngfnl.plist"
   },
   {
     "name": "Ksign National Oilwell",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
-    "icon": "https://website.khoindvn.io.vn/img/pf/icon-512.png",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
     "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/mhgbkhplggio.plist"
   }
 ]
