@@ -1,19 +1,5 @@
 [
   {
-    "name": "Ksign HSBC Bank",
-    "bundle_id": "app.ksign.com",
-    "version": "1.0",
-    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
-    "download": "itms-services://?action=download-manifest&url=https://ricehubv2.netlify.app/OtherPlist/HSBCKsign.plist"
-  },
-  {
-    "name": "Ksign VINWASH Bank",
-    "bundle_id": "app.ksign.com",
-    "version": "1.0",
-    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
-    "download": "itms-services://?action=download-manifest&url=https://ricehubv2.netlify.app/OtherPlist/vwash.plist"
-  },
-  {
     "name": "Ksign Ecolab",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
