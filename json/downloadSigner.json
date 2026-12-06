@@ -1,5 +1,12 @@
 [
   {
+    "name": "Ksign NongHyup Agribusiness",
+    "bundle_id": "app.ksign.com",
+    "version": "1.0",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlk6oHRX_isIEsA0183yypCcVuMNaseuGzSymQIUY1g&s",
+    "download": "itms-services://?action=download-manifest&url=https://website.khoindvn.io.vn/plists/pcafbnloipgd.plist"
+  },
+  {
     "name": "Ksign Ecolab",
     "bundle_id": "app.ksign.com",
     "version": "1.0",
